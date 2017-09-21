@@ -21,7 +21,9 @@
 ### Запуск gradle
 
 Посмотреть список доступных задач
+
   `./gradlew tasks`
 
 Скомпилировать код задачи, собрать jar, прогнать юнит-тесты, прогнать checkstyle
+
   `./gradlew :task-01-containers:build`
