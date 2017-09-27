@@ -1,5 +1,6 @@
 ### Info
 [Информация про стурктуре репозитория и запуску билдов](https://github.com/frikadelki/csc-nsk-java2017-tasks/wiki/Project-Structure-&-Build-Info)
+[Алгоритм сдачи задачи](https://github.com/frikadelki/csc-nsk-java2017-tasks/wiki/Task-Workflow)
 
 #### Ключевые договоренности
 - Для запуска сборки, проверок стиля и юнит-тестов используем gradle. Если оно не собирается через грэйдл, оно не собирается.
