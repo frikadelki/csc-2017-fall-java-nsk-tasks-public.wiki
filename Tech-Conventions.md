@@ -9,7 +9,7 @@ https://drive.google.com/file/d/0B4SRlKEfyfEaYzZxX0RPYnRZY0U/view
 
 #### Code Style
 * Будет поправлен чекстайлом ...
-* ... а где не будет, мы будем допллним по необходимости.
+* ... а где не будет, мы дополним по необходимости.
 
 * Не должно быть закоментированного кода. (Комментарии - ок, не ок, код закрытый комментариями "про запас", или "для отладки"). Для отладки используйте отладчик, или логирование. "Про запас" - помнит система контроля версий.
 
@@ -24,7 +24,6 @@ import thingamajig.utils;
 
 import static thingamajig.utils.Bass;
 
-
 public class Buffer {
   public static final String SOME_CONSTANT = "123";
   
@@ -34,11 +33,11 @@ public class Buffer {
   public class InnerBuffer {
   }
 
-  // public/private static "constructors"
-  public static Buffer makeBufferWithStuff(Stuff f) {
+  public static void staticFoo() {
   }
 
-  public static void staticFoo() {
+  // public static "constructors" a.k.a 'factory method'
+  public static Buffer makeBufferWithStuff(Stuff f) {
   }
 
   // instance-variables (TODO: need to define order for visibility modifiers)
@@ -49,7 +48,7 @@ public class Buffer {
   public Buffer() {
   }
 
-  // public and private instance methods grouped logically accoding to their shared responsibilities & data
+  // public and private instance methods grouped logically according to their shared responsibilities & data
   public void doBuffering() {
   }
 
@@ -59,7 +58,7 @@ public class Buffer {
   private void doOutputBuffering() {
   }
 
-  // public non-internally used getter methods
+  // public non-internally used getter methods and 'obvious' overrides
 
   private static final String SOME_PRIVATE_CONSTANT = "123";
 
