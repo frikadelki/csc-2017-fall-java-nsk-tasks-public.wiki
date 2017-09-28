@@ -1,0 +1,69 @@
+#### Code Style
+* Будет поправлен чекстайлом ...
+* ... а где не будет, мы будем допллним по необходимости.
+
+* Не должно быть закоментированного кода. (Комментарии - ок, не ок, код закрытый комментариями "про запас", или "для отладки"). Для отладки используйте отладчик, или логирование. "Про запас" - помнит система контроля версий.
+
+#### Структура Java файла
+
+```
+// Copyright Notice
+
+package thingamajig.io;
+
+import thingamajig.utils;
+
+import static thingamajig.utils.Bass;
+
+
+public class Buffer {
+  public static final String SOME_CONSTANT = "123";
+  
+  public static class NestedBuffer {
+  }
+  
+  public class InnerBuffer {
+  }
+
+  // public/private static "constructors"
+  public static Buffer makeBufferWithStuff(Stuff f) {
+  }
+
+  public static void staticFoo() {
+  }
+
+  // instance-variables (TODO: need to define order for visibility modifiers)
+  private int mCounter = 0;
+  private String mString = "";
+
+  // Actual constructors
+  public Buffer() {
+  }
+
+  // public and private instance methods grouped logically accoding to their shared responsibilities & data
+  public void doBuffering() {
+  }
+
+  private void doInputBuffering() {
+  }
+
+  private void doOutputBuffering() {
+  }
+
+  // public non-internally used getter methods
+
+  private static final String SOME_PRIVATE_CONSTANT = "123";
+
+  private static void privateStaticFoo() {
+  }
+  
+  private static class PrivateNestedBuffer {
+  }
+  
+  private class PrivateInnerBuffer {
+  }
+}
+```
+
+- приватные инстанс методы располагаются по месту использования, в попытке отразить логическую структуру алгоритма/структуры данных
+- тривиальные геттры рекомендуется располагать непосредственно перед началом статической приватной части класса, после всех прочих инстанс членов
