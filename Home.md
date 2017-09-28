@@ -4,6 +4,8 @@
 
 [Алгоритм сдачи задачи](https://github.com/frikadelki/csc-nsk-java2017-tasks/wiki/Task-Workflow)
 
+[Договоренности по коду](https://github.com/frikadelki/csc-2017-fall-java-nsk-tasks-public/wiki/Code-Conventions)
+
 #### Ключевые договоренности
 - Для запуска сборки, проверок стиля и юнит-тестов используем gradle. Если оно не собирается через грэйдл, оно не собирается.
 - Сдачу задач ведем в отдельных приватных клонах репозитория на github.
