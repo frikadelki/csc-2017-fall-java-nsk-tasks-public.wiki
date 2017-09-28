@@ -1,4 +1,4 @@
-## Данные требования - обязательны для успешной сдачи задач, а так же
+### Данные требования обязательны для успешной сдачи задач, а так же
 https://drive.google.com/file/d/0B4SRlKEfyfEaYzZxX0RPYnRZY0U/view
 
 #### Repository & project structure
