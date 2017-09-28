@@ -1,10 +1,13 @@
 ### Info
 
+Дефолтный канал связи - слак.
+Экстренный канал связи - телеграм.
+
+[Технические договоренности](https://github.com/frikadelki/csc-2017-fall-java-nsk-tasks-public/wiki/Code-Conventions)
+
 [Информация по стурктуре репозитория и запуску билдов](https://github.com/frikadelki/csc-nsk-java2017-tasks/wiki/Project-Structure-&-Build-Info)
 
 [Алгоритм сдачи задачи](https://github.com/frikadelki/csc-nsk-java2017-tasks/wiki/Task-Workflow)
-
-[Договоренности по коду](https://github.com/frikadelki/csc-2017-fall-java-nsk-tasks-public/wiki/Code-Conventions)
 
 #### Ключевые договоренности
 - Для запуска сборки, проверок стиля и юнит-тестов используем gradle. Если оно не собирается через грэйдл, оно не собирается.
