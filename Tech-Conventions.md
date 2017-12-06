@@ -17,6 +17,7 @@ https://drive.google.com/file/d/0B4SRlKEfyfEaYzZxX0RPYnRZY0U/view
     * интерфейс может extends другие интерфейсы
     * final/abstract class может extends abstract class
     * final/abstract class  может implements интерфейсы
+* Не допускается использование `break label` & `continue label`
 
 #### Copyright
 В начале каждого файла должен располагаться копирайт следующего формата:
