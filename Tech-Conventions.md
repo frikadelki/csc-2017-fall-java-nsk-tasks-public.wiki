@@ -18,6 +18,7 @@ https://drive.google.com/file/d/0B4SRlKEfyfEaYzZxX0RPYnRZY0U/view
     * final/abstract class может extends abstract class
     * final/abstract class  может implements интерфейсы
 * Не допускается использование `break label` & `continue label`
+* Использование synchronized методов допускается только для внутренних/вложенных классов экземпляры которых никогда не покидают тело объемлющего класса (и в общем случае не рекомендуется вовсе).
 
 #### Copyright
 В начале каждого файла должен располагаться копирайт следующего формата:
